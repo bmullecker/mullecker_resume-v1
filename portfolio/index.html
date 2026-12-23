@@ -66,10 +66,10 @@ a:focus-visible,button:focus-visible,.shots:focus-visible{outline:3px solid var(
 .score{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px 32px;border-top:1px solid var(--line);margin-top:48px;padding-top:24px}
 .score h3{width:100%}.score span{font-size:15px;color:var(--soft)}.score b{font:700 40px "Schibsted Grotesk",sans-serif;color:var(--link);margin-right:8px}
 .demo{margin-top:48px;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:#f6f5f0}
-.demo button{position:relative;display:block;width:100%;padding:0;border:0;cursor:pointer;height:clamp(420px,52vw,620px);background:#0a0b10}
-.demo button img{width:100%;height:100%;object-fit:cover;object-position:top;opacity:.38}
-.demo button span{position:absolute;inset:0;display:grid;place-content:center;justify-items:center;gap:16px;padding:24px;color:#fff;font:17px/1.5 Inter,sans-serif}
-.demo .btn{font-size:19px;padding:16px 30px}.demo small{font-size:16px;max-width:38ch}
+.demo:not(:has(iframe)){position:relative;height:clamp(440px,52vw,620px);background:#0a0b10}
+.demo>img{width:100%;height:100%;object-fit:cover;object-position:top;opacity:.2;display:block}
+.demo .pick{position:absolute;inset:0;display:grid;place-content:center;justify-items:center;text-align:center;gap:20px;padding:24px;color:#fff;font:17px/1.5 Inter,sans-serif}.demo .pick p{margin:0;font-size:clamp(24px,3vw,32px);color:#fff}.demo .pick div{display:flex;flex-wrap:wrap;justify-content:center;gap:14px}
+.demo .btn{font-size:19px;padding:15px 28px}.demo small{font-size:16px;max-width:40ch}
 .demo iframe{display:block;width:100%;height:min(820px,86vh);border:0}
 @media(max-width:900px){.lead,.facts{grid-template-columns:minmax(0,1fr)}.flow{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style>
@@ -84,11 +84,13 @@ a:focus-visible,button:focus-visible,.shots:focus-visible{outline:3px solid var(
 <li><b>Invoices</b>Deposit, final, monthly and installment PDFs</li>
 <li><b>Build</b>Files, messages and a staging link in one place</li>
 <li><b>Launch</b>Every step logged on one timeline</li></ol>
-<div class="demo" id="demo"><button id="start" type="button"><img src="img/crm-dash.jpg" width="1652" height="1092" loading="lazy" alt=""><span><b class="btn">Try the live demo</b><small>Real app, sample clients. Build a quote, then open it as the client and sign it.</small></span></button></div>
+<div class="demo" id="demo"><img src="img/crm-dash.jpg" width="1652" height="1092" loading="lazy" alt=""><div class="pick"><p><b>Try the live demo</b></p><div><button class="btn" type="button" data-demo="">As the studio</button><button class="btn" type="button" data-demo="#client">As a client</button></div><small>Real app, sample clients. Switch sides any time, and sign an agreement if you like.</small></div></div>
 <div class="shotbar"><h3>Inside the app</h3><div><button id="prev" aria-label="Previous screenshot">‹</button> <button id="next" aria-label="Next screenshot">›</button></div></div>
 <div class="shots" id="shots" tabindex="0" role="region" aria-label="Decorum screenshots">
 <figure><img src="img/crm-new.jpg" width="1652" height="1092" loading="lazy" alt="New engagement form with a live price total beside it"><p class="cap">Building a quote. The total updates as options change.</p></figure>
 <figure><img src="img/crm-review.jpg" width="1652" height="1092" loading="lazy" alt="Client page with a service agreement and signature form"><p class="cap">What the client sees: their quote, agreement and signature form.</p></figure>
+<figure><img src="img/crm-client.jpg" width="1652" height="1092" loading="lazy" alt="Client page asking them to approve an addition, with their documents below"><p class="cap">The client's page. They approve additions, sign agreements and find invoices here.</p></figure>
+<figure><img src="img/crm-updates.jpg" width="1652" height="1092" loading="lazy" alt="Client page with file uploads and a thread of updates and revision requests"><p class="cap">Files, updates and revision requests, all in one thread.</p></figure>
 <figure><img src="img/crm-detail.jpg" width="1652" height="1092" loading="lazy" alt="Client record showing status and a dated timeline"><p class="cap">One client's record, with the full timeline.</p></figure>
 <figure><img src="img/crm-list.jpg" width="1652" height="1092" loading="lazy" alt="Searchable list of clients with status, deposit and final payment"><p class="cap">Every client, searchable by status and package.</p></figure>
 </div>
@@ -166,7 +168,7 @@ if(self!==top)document.querySelectorAll('a[href^="pressure-washing/"],a[href^="p
 const s=document.getElementById('shots'),go=d=>s.scrollBy({left:d*s.firstElementChild.offsetWidth,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});
 // The PDF is only on the real site, so hide its links wherever it is missing.
 if(location.protocol!=='file:')fetch('William_Mullecker_Resume.pdf',{method:'HEAD'}).then(r=>{if(!r.ok||!/pdf/.test(r.headers.get('content-type')||''))throw 0}).catch(()=>document.querySelectorAll('.pdf').forEach(a=>a.hidden=true));
-document.getElementById('start').onclick=()=>{const f=document.createElement('iframe');f.src='demo/index.html';f.title='Decorum live demo';document.getElementById('demo').replaceChildren(f);f.focus()};
+document.querySelectorAll('[data-demo]').forEach(b=>b.onclick=()=>{const f=document.createElement('iframe');f.src='demo/index.html'+b.dataset.demo;f.title='Decorum live demo';document.getElementById('demo').replaceChildren(f);f.focus()});
 document.getElementById('prev').onclick=()=>go(-1);document.getElementById('next').onclick=()=>go(1);
 s.onkeydown=e=>{const d={ArrowLeft:-1,ArrowRight:1}[e.key];if(d){e.preventDefault();go(d)}};
 }</script>

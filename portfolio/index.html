@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>William Mullecker portfolio</title>
+<meta name="claude:search" content="Portfolio site of a senior front-end developer. Opens on an indigo hero with a screenshot of a client management system, then a case study with a live demo, recent sites, tools to try, experience with a link to the full resume, and contact details.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Schibsted+Grotesk:wght@500;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#12132b);--ink:light-dark(#1b1d3a,#eceefc);--soft:light-dark(#54577a,#b3b7dc);--tint:light-dark(#eceefa,#1c1e42);--line:light-dark(#d3d6ee,#34376a);--link:light-dark(#343d9e,#aab2ff);--indigo:#343d9e;--coral:#ff7a59}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:20px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Schibsted Grotesk",Inter,sans-serif;line-height:1.08;margin:0;text-wrap:balance}
+h1,h2{font-size:clamp(32px,4.6vw,52px);letter-spacing:-.02em}h3{font-size:22px;line-height:1.2}
+p{margin:0;max-width:64ch}a{color:var(--link);text-underline-offset:3px}img{display:block;max-width:100%;height:auto}
+a:focus-visible,button:focus-visible,.shots:focus-visible{outline:3px solid var(--coral);outline-offset:3px}
+.band{padding:clamp(48px,7vw,96px) max(5vw,20px)}.in{max-width:1240px;margin:auto}
+.cap{font-size:14px;color:var(--soft);margin-top:10px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<style>
+.hero{background:var(--indigo);color:#fff;padding-top:0;padding-bottom:0;overflow:hidden}
+.hero nav{display:flex;flex-wrap:wrap;gap:4px 24px;align-items:center;padding:18px 0}
+.hero nav b{font:700 18px "Schibsted Grotesk",sans-serif;margin-right:auto}
+.hero nav a{color:#fff;text-decoration:none;padding:10px 0;font-size:16px}.hero nav a:hover{text-decoration:underline}
+.top{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,4vw,64px);align-items:end;padding-top:clamp(28px,5vw,72px)}
+.top>div{padding-bottom:clamp(36px,6vw,88px);align-self:center}.top p{margin:20px 0 28px;color:#dfe2ff;font-size:18px}
+.btn{display:inline-block;background:var(--coral);color:#22120c;font-weight:600;text-decoration:none;padding:12px 22px;border-radius:6px}
+.btn:hover{background:#ff9176}
+.top figure{margin:0 -12vw 0 0}.top img{border-radius:10px 0 0 0;box-shadow:0 -10px 60px #0005;width:100%}
+@media(max-width:760px){.top{grid-template-columns:minmax(0,1fr)}.top>div{padding-bottom:0}.top figure{margin-right:-28vw}.hero nav b{width:100%}}
+</style>
+<header class="band hero"><div class="in">
+<nav aria-label="Main"><b>William Mullecker</b><a href="#decorum">Case study</a><a href="#design">Sites</a><a href="#tools">Tools</a><a href="#experience">Experience</a><a href="#contact">Contact</a></nav>
+<div class="top"><div>
+<h1>Senior <span style="white-space:nowrap">front-end</span> developer who also designs</h1>
+<p>13+ years building for agencies and enterprise teams: custom WordPress, React, and CSS that holds up in every browser.</p>
+<a class="btn" href="#contact">Get in touch</a></div>
+<figure><img src="img/crm-dash.jpg" width="1652" height="1092" alt="Decorum dashboard showing deposits collected, a pipeline by stage, new leads and client messages"></figure>
+</div></div></header>
+
+<style>
+.lead{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:24px clamp(28px,5vw,80px);align-items:end}
+.flow{list-style:none;margin:48px 0 0;padding:0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:3px}
+.flow li{background:var(--tint);padding:16px;font-size:15px;line-height:1.45;color:var(--soft)}
+.flow b{display:block;color:var(--ink);font:700 18px "Schibsted Grotesk",sans-serif;margin-bottom:4px}
+.flow li:last-child{background:var(--indigo);color:#dfe2ff}.flow li:last-child b{color:#fff}
+.shotbar{display:flex;justify-content:space-between;align-items:center;gap:16px;margin:48px 0 14px}
+.shotbar button{font:600 20px Inter,sans-serif;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.shotbar button:hover{background:var(--tint)}
+.shots{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px}
+.shots figure{margin:0;flex:0 0 min(840px,88%);scroll-snap-align:start}.shots img{border:1px solid var(--line);border-radius:8px}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px clamp(24px,4vw,56px);margin-top:48px}
+.facts p{margin-top:8px;color:var(--soft)}
+.score{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px 32px;border-top:1px solid var(--line);margin-top:48px;padding-top:24px}
+.score h3{width:100%}.score span{font-size:15px;color:var(--soft)}.score b{font:700 40px "Schibsted Grotesk",sans-serif;color:var(--link);margin-right:8px}
+.demo{margin-top:48px;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:#f6f5f0}
+.demo button{position:relative;display:block;width:100%;padding:0;border:0;cursor:pointer;height:clamp(420px,52vw,620px);background:#0a0b10}
+.demo button img{width:100%;height:100%;object-fit:cover;object-position:top;opacity:.38}
+.demo button span{position:absolute;inset:0;display:grid;place-content:center;justify-items:center;gap:16px;padding:24px;color:#fff;font:17px/1.5 Inter,sans-serif}
+.demo .btn{font-size:19px;padding:16px 30px}.demo small{font-size:16px;max-width:38ch}
+.demo iframe{display:block;width:100%;height:min(820px,86vh);border:0}
+@media(max-width:900px){.lead,.facts{grid-template-columns:minmax(0,1fr)}.flow{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<main>
+<section class="band" id="decorum"><div class="in">
+<div class="lead"><h2>Decorum runs a web studio from first quote to launch</h2>
+<p>I designed and built it for my own studio, Dayshift, in place of a paid proposal and CRM tool. Clients get one private link. I get one dashboard.</p></div>
+<ol class="flow">
+<li><b>Quote</b>Pages, copywriting and add-ons are priced as I pick them</li>
+<li><b>Contract</b>The agreement is written from the quote</li>
+<li><b>Signature</b>Signed online, with a timestamp and a hash of the text</li>
+<li><b>Invoices</b>Deposit, final, monthly and installment PDFs</li>
+<li><b>Build</b>Files, messages and a staging link in one place</li>
+<li><b>Launch</b>Every step logged on one timeline</li></ol>
+<div class="demo" id="demo"><button id="start" type="button"><img src="img/crm-dash.jpg" width="1652" height="1092" loading="lazy" alt=""><span><b class="btn">Try the live demo</b><small>Real app, sample clients. Build a quote, then open it as the client and sign it.</small></span></button></div>
+<div class="shotbar"><h3>Inside the app</h3><div><button id="prev" aria-label="Previous screenshot">‹</button> <button id="next" aria-label="Next screenshot">›</button></div></div>
+<div class="shots" id="shots" tabindex="0" role="region" aria-label="Decorum screenshots">
+<figure><img src="img/crm-new.jpg" width="1652" height="1092" loading="lazy" alt="New engagement form with a live price total beside it"><p class="cap">Building a quote. The total updates as options change.</p></figure>
+<figure><img src="img/crm-review.jpg" width="1652" height="1092" loading="lazy" alt="Client page with a service agreement and signature form"><p class="cap">What the client sees: their quote, agreement and signature form.</p></figure>
+<figure><img src="img/crm-detail.jpg" width="1652" height="1092" loading="lazy" alt="Client record showing status and a dated timeline"><p class="cap">One client's record, with the full timeline.</p></figure>
+<figure><img src="img/crm-list.jpg" width="1652" height="1092" loading="lazy" alt="Searchable list of clients with status, deposit and final payment"><p class="cap">Every client, searchable by status and package.</p></figure>
+</div>
+<p class="cap">All clients and amounts shown are made up.</p>
+<div class="facts">
+<div><h3>One pricing engine</h3><p>The browser and the server run the same pricing code, so the total a client sees is the total the server saves.</p></div>
+<div><h3>No server to look after</h3><p>React and Vite on the front. Cloudflare Functions, a D1 database and R2 file storage behind it.</p></div>
+<div><h3>Safe to change</h3><p>Development, staging and production each have their own database, and every schema change is a numbered migration.</p></div></div>
+<div class="score"><h3>Lighthouse, dayshift.agency on desktop</h3><span><b>100</b>Performance</span><span><b>100</b>Accessibility</span><span><b>100</b>Best practices</span><span><b>100</b>SEO</span></div>
+<p class="cap">Measured July 2026. Mobile scored 94 for performance and 100 for the rest. <a href="https://dayshift.agency" target="_blank" rel="noopener">Visit dayshift.agency</a></p>
+</div></section>
+
+<style>
+.design{background:var(--tint)}.work{margin-top:48px;display:grid;gap:clamp(48px,6vw,80px)}
+.work article{display:grid;grid-template-columns:minmax(0,8fr) minmax(0,4fr);gap:20px clamp(24px,4vw,56px);align-items:end}
+.work .pic{position:relative;padding-bottom:36px}.work .pic img:first-child{width:92%;border-radius:8px;box-shadow:0 12px 40px #0b0d3024}
+.work .pic .ph{position:absolute;right:0;bottom:0;width:19%;border-radius:12px;border:4px solid #14162f;box-shadow:0 12px 30px #0b0d3050}
+.work p{margin-top:10px;color:var(--soft)}.work a{display:inline-block;margin-top:14px;font-weight:600}
+@media(max-width:760px){.work article{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band design" id="design"><div class="in">
+<h2>Websites I built from scratch</h2>
+<div class="work">
+<article><div class="pic"><img src="img/dayshift-hero.jpg" width="1600" height="1000" loading="lazy" alt="Dayshift homepage, reading Your next customer is already searching for you"><img class="ph" src="img/dayshift-m.jpg" width="585" height="1170" loading="lazy" alt="Dayshift homepage on a phone"></div>
+<div><h3>Dayshift</h3><p>Brand, copy, design and code for my own studio. It scores 100 across all four Lighthouse checks on desktop.</p><a href="https://dayshift.agency" target="_blank" rel="noopener">Visit dayshift.agency</a></div></article>
+<article><div class="pic"><img src="img/umlaut.jpg" width="1600" height="1000" loading="lazy" alt="Umlaut homepage panel with heavy white type on black, reading Brutal design, real results"><img class="ph" src="img/umlaut-m.jpg" width="585" height="1170" loading="lazy" alt="Umlaut homepage on a phone, with the logo in burnt orange"></div>
+<div><h3>Umlaut</h3><p>A brand and site for a studio concept. Full-screen panels snap as you scroll, and the two dots of the umlaut run through the logo and the menu.</p><a href="https://umlaut.pages.dev" target="_blank" rel="noopener">Visit umlaut.pages.dev</a></div></article>
+<article><div class="pic"><img src="img/lawn.jpg" width="1600" height="1000" loading="lazy" alt="Property care homepage with a freshly striped lawn and large white and green type"><img class="ph" src="img/lawn-m.jpg" width="585" height="1170" loading="lazy" alt="The same homepage on a phone"></div>
+<div><h3>Property care concept</h3><p>A concept site for a landscaper, assembled from my own React component kit. A free estimate or a phone call is always one tap away.</p><a href="property-care/index.html" target="_blank" rel="noopener">Open the site</a></div></article>
+<article><div class="pic"><img src="img/wash.jpg" width="1600" height="1000" loading="lazy" alt="Pressure washing homepage with a draggable before and after photo of a fence"><img class="ph" src="img/wash-m.jpg" width="585" height="1170" loading="lazy" alt="The same homepage on a phone"></div>
+<div><h3>Pressure washing concept</h3><p>A concept site for a local business. Visitors drag a slider to see each job before and after, so the work does the selling.</p><a href="pressure-washing/index.html" target="_blank" rel="noopener">Open the site</a></div></article>
+<article><div class="pic"><img src="img/branch.jpg" width="1000" height="685" loading="lazy" alt="Branch Community homepage with an aerial photo of the church at dusk"><img class="ph" src="img/branch-m.jpg" width="390" height="768" loading="lazy" alt="Branch Community homepage on a phone"></div>
+<div><h3>Branch Community</h3><p>Full design and build on a custom WordPress theme that the church can edit without a developer.</p><a href="https://www.branchco.org" target="_blank" rel="noopener">Visit branchco.org</a></div></article>
+</div></div></section>
+
+<style>
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px clamp(32px,6vw,96px)}
+.rows{list-style:none;margin:28px 0 0;padding:0}.rows li{border-top:1px solid var(--line);padding:18px 0}
+.rows a,.rows h3{font:700 20px "Schibsted Grotesk",sans-serif}.rows p{color:var(--soft);margin-top:4px}
+@media(max-width:760px){.two{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="tools"><div class="in two">
+<div><h2>Tools you can try</h2><ul class="rows">
+<li><a href="https://shirt-designer.pages.dev" target="_blank" rel="noopener">Shirt designer</a><p>Pick a garment and color, add text or images, drag them into place, undo, and export a PNG. React and Fabric.js.</p></li>
+<li><a href="https://mullecker-resume.pages.dev" target="_blank" rel="noopener">Resume builder</a><p>Edit in place, keep several versions, and save a PDF. Changes stay in your own browser. React and TypeScript.</p></li></ul></div>
+<div><h2>Bigger WordPress builds</h2><ul class="rows">
+<li><a href="https://www.kraftworkk9pro.com" target="_blank" rel="noopener">Kraftwork K9 Pro</a><p>A full custom WordPress theme for a German Shepherd breeder, with dog listings, a store and training pages. I built all of it from a supplied design, and the client has run it entirely on their own since launch.</p></li>
+<li><h3>PsychU, 2017–2019</h3><p>A mental health community on WordPress. I designed and built the whole site myself at OPEN MINDS, and membership grew from 19,000 to 48,000. It has been redesigned since I left.</p></li></ul></div>
+</div></section>
+
+<style>
+.exphead{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:center}button.btn{border:0;font:600 17px/1.6 Inter,sans-serif;cursor:pointer}
+.cvb{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center}.cvb .pdf{font-weight:600;padding:10px 0}
+.exp{background:var(--tint)}.exp ul{list-style:none;padding:0;margin:36px 0 0}
+.exp li{display:grid;grid-template-columns:130px minmax(0,4fr) minmax(0,6fr);gap:4px 28px;padding:18px 0;border-top:1px solid var(--line)}
+.exp span{color:var(--soft)}.exp b{font-weight:600}
+@media(max-width:760px){.exp li{grid-template-columns:minmax(0,1fr)}}
+.end{background:var(--indigo);color:#fff}.end p{margin:16px 0 28px;color:#dfe2ff}.end .links{display:flex;flex-wrap:wrap;gap:16px 32px;align-items:center}.end .links a:not(.btn){color:#fff;padding:10px 0}
+</style>
+<section class="band exp" id="experience"><div class="in"><div class="exphead"><h2>Experience</h2><div class="cvb"><a class="btn" href="https://mullecker-resume.pages.dev" target="_blank" rel="noopener">Open full resume</a><a class="pdf" href="William_Mullecker_Resume.pdf" download>Download PDF</a></div></div><ul>
+<li><span>2026–Present</span><b>TAG Digital Marketing</b><span>Front-end and WordPress. 100+ sites for 60+ fitness and recreation clients.</span></li>
+<li><span>2025–2026</span><b>Independent and contract</b><span>React CMS, client portal and design tools.</span></li>
+<li><span>2021–2025</span><b>Listrak</b><span>Email and SMS sign-up experiences for enterprise retail.</span></li>
+<li><span>2020–2021</span><b>WebTek</b><span>Senior full-stack. 50+ custom WordPress themes.</span></li>
+<li><span>2017–2019</span><b>OPEN MINDS</b><span>Designed and built PsychU.org. Accessible Laravel front ends.</span></li>
+<li><span>2016–2017</span><b>Shift Lab NY</b><span>React components and reusable libraries.</span></li>
+<li><span>2014–2016</span><b>AGIS</b><span>Sole developer and designer on client web apps.</span></li></ul></div></section>
+</main>
+<footer class="band end" id="contact"><div class="in"><h2>Looking for a <span style="white-space:nowrap">front-end</span> developer?</h2>
+<p>I'm based in Pennsylvania and open to full-time remote roles.</p>
+<div class="links"><a class="btn" href="mailto:bmullecker@gmail.com">bmullecker@gmail.com</a><a href="https://www.linkedin.com/in/bmullecker" target="_blank" rel="noopener">LinkedIn</a></div></div></footer>
+<script>{
+// Inside a preview frame the concept sites can't open a new tab, so they open in place there.
+if(self!==top)document.querySelectorAll('a[href^="pressure-washing/"],a[href^="property-care/"]').forEach(a=>a.removeAttribute('target'));
+const s=document.getElementById('shots'),go=d=>s.scrollBy({left:d*s.firstElementChild.offsetWidth,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});
+// The PDF is only on the real site, so hide its links wherever it is missing.
+if(location.protocol!=='file:')fetch('William_Mullecker_Resume.pdf',{method:'HEAD'}).then(r=>{if(!r.ok||!/pdf/.test(r.headers.get('content-type')||''))throw 0}).catch(()=>document.querySelectorAll('.pdf').forEach(a=>a.hidden=true));
+document.getElementById('start').onclick=()=>{const f=document.createElement('iframe');f.src='demo/index.html';f.title='Decorum live demo';document.getElementById('demo').replaceChildren(f);f.focus()};
+document.getElementById('prev').onclick=()=>go(-1);document.getElementById('next').onclick=()=>go(1);
+s.onkeydown=e=>{const d={ArrowLeft:-1,ArrowRight:1}[e.key];if(d){e.preventDefault();go(d)}};
+}</script>
+</body></html>

@@ -1,0 +1,1 @@
+var e=(e,t={})=>fetch(e,t);function t({children:e}){return e}function n(){return{authFetch:e,adminPassword:``}}export{n,t};

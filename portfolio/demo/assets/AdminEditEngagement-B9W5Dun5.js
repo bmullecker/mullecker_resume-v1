@@ -1,0 +1,1 @@
+import{F as e,k as t}from"./index-ByugAluz.js";import{t as n}from"./AdminAuthContext-BIHeBpRx.js";import{NewEngagementForm as r}from"./AdminNewEngagement-Y6JFnREq.js";var i=t();function a(){let{id:t}=e();return(0,i.jsx)(r,{engagementId:t})}function o(){return(0,i.jsx)(n,{children:(0,i.jsx)(a,{})})}export{o as AdminEditEngagement};

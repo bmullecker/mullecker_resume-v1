@@ -305,6 +305,24 @@ export default function EditorSidebar({
                   onChange={(e) => handlePersonalInfoChange('email', e.target.value)}
                 />
               </div>
+              <div className="form-group">
+                <label className="form-label">LinkedIn</label>
+                <input
+                  type="text"
+                  className="form-input"
+                  value={data.personalInfo.linkedin ?? ''}
+                  onChange={(e) => handlePersonalInfoChange('linkedin', e.target.value)}
+                />
+              </div>
+              <div className="form-group">
+                <label className="form-label">Portfolio Link</label>
+                <input
+                  type="text"
+                  className="form-input"
+                  value={data.personalInfo.portfolio ?? ''}
+                  onChange={(e) => handlePersonalInfoChange('portfolio', e.target.value)}
+                />
+              </div>
             </div>
           )}
         </div>

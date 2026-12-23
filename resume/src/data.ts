@@ -5,6 +5,7 @@ export interface PersonalInfo {
   phone: string;
   email: string;
   linkedin: string;
+  portfolio?: string;
 }
 
 export interface SkillCategory {
@@ -53,7 +54,8 @@ export const resumeData: ResumeData = {
     "location": "",
     "phone": "570-573-6459",
     "email": "bmullecker@gmail.com",
-    "linkedin": "linkedin.com/in/bmullecker"
+    "linkedin": "linkedin.com/in/bmullecker",
+    "portfolio": ""
   },
   "summary": "Senior Front-End Developer & UI/UX Designer with over <strong>13</strong> years of experience bridging the gap between high-fidelity design and scalable implementation. A rare hybrid of creative vision and technical precision specializing in building responsive, high-performance web interfaces that drive measurable business growth. Expert in accessibility, performance optimization, and custom CMS integrations for enterprise and SaaS environments.",
   "skills": [

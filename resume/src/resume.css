@@ -13,8 +13,8 @@
 .r-name { font-size: 31px; line-height: 1.05; font-weight: 700; text-transform: uppercase; color: #374151; }
 #resume-content .r-role { margin-top: 4px; font-size: 18px; font-weight: 700; text-transform: uppercase; color: #4b5563; }
 .r-contact { margin-top: 15px; display: flex; flex-wrap: wrap; gap: 7px; }
-.r-contact span, .r-chip { background: #eceef8; border-radius: 4px; color: #374151; }
-.r-contact span { padding: 4px 10px; }
+.r-contact > *, .r-chip { background: #eceef8; border-radius: 4px; color: #374151; }
+.r-contact > * { padding: 4px 10px; text-decoration: none; }
 .r-section { margin-top: 30px; }
 .r-heading { display: table; font-size: 11px; font-weight: 600; text-transform: uppercase; color: #3f48a0; border-bottom: 1.5px solid #8c93cc; padding-bottom: 3px; }
 #resume-content .r-body { padding-top: 10px; }

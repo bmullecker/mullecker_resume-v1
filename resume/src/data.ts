@@ -48,9 +48,9 @@ export interface VersionsStore {
 
 export const resumeData: ResumeData = {
   "personalInfo": {
-    "name": "Bill Mullecker",
+    "name": "William Mullecker",
     "title": "Senior Front-End Developer",
-    "location": "York, PA",
+    "location": "",
     "phone": "570-573-6459",
     "email": "bmullecker@gmail.com",
     "linkedin": "linkedin.com/in/bmullecker"
@@ -63,21 +63,26 @@ export const resumeData: ResumeData = {
         "HTML5",
         "CSS3",
         "JavaScript (ES6+)",
-        "React",
+        "jQuery",
+        "Sass",
+        "CSS Grid/Flexbox",
         "Tailwind",
-        "Bootstrap"
+        "Bootstrap",
+        "React"
       ]
     },
     {
       "category": "Back-End",
       "items": [
         "PHP",
-        ".NET",
-        "MySQL",
         "WordPress",
+        "ACF",
+        "Laravel",
+        "REST APIs",
+        "Headless CMS",
         "Shopify",
-        "Laravel (MVC)",
-        "API Integrations"
+        "MySQL",
+        ".NET"
       ]
     },
     {
@@ -85,36 +90,57 @@ export const resumeData: ResumeData = {
       "items": [
         "UI/UX Design",
         "Figma",
-        "Adobe XD",
+        "Prototyping",
         "Photoshop",
         "Illustrator",
+        "Adobe XD",
         "Sketch"
       ]
     },
     {
-      "category": "Optimization",
+      "category": "Practices",
       "items": [
-        "WCAG",
-        "SEO",
+        "Accessibility (WCAG)",
         "Performance",
         "Core Web Vitals",
+        "SEO",
         "Git",
-        "Agile",
-        "Scrum"
+        "Agile/Scrum",
+        "AI-Assisted Dev"
       ]
     }
   ],
   "experience": [
     {
-      "role": "Senior Front-End Developer",
+      "role": "Front-End & WordPress Developer",
+      "company": "TAG Digital Marketing",
+      "date": "2026 – Present",
+      "responsibilities": [
+        "Help develop and maintain <strong>100+</strong> main, join, and offer sites for <strong>60+</strong> fitness and recreation clients in the US and Canada.",
+        "Led the launch of the high-volume membership join site for Absolute Recomp, a gym chain expanding nationally.",
+        "Build conversion-focused join funnels with REST API integrations for GymSales, ABC Fitness, and Zapier.",
+        "Created automated AI workflows for campaign rollouts, development, testing, and client offboarding."
+      ]
+    },
+    {
+      "role": "Front-End Developer",
+      "company": "Independent & Contract Projects",
+      "date": "2025 – 2026",
+      "responsibilities": [
+        "Engineered a React-based headless CMS and landing page builder optimized for local business SEO.",
+        "Built a custom CRM and client portal with intake forms, payments, file uploads, and status tracking.",
+        "Developed a React resume builder and a real-time shirt design tool."
+      ]
+    },
+    {
+      "role": "Front-End Developer",
       "company": "Listrak",
       "date": "2021 – 2025",
       "responsibilities": [
-        "Developed high-conversion, JavaScript-driven email and SMS marketing components for enterprise retail sites.",
-        "Built an interactive JavaScript demo platform enabling strategy teams to showcase live technical integrations to clients.",
-        "Drove client list growth by <strong>30%</strong> via optimized sign-up flows, contributing to an up-to <strong>562%</strong> increase in trigger revenue.",
-        "Maintained Listrak's enterprise boilerplates to ensure cross-browser compatibility and strict WCAG standards.",
-        "Leveraged AI and agentic development workflows to accelerate code generation and expedite problem-solving."
+        "Designed and built email/SMS popups for enterprise retail, growing lists <strong>30%</strong> and helping lift trigger revenue up to <strong>562%</strong>.",
+        "Served as the team’s go-to CSS expert, solving styling and layout issues for other developers, including seniors.",
+        "Architected a JavaScript demo platform for strategy teams, and demoed campaigns live to clients and stakeholders.",
+        "Ran cross-browser QA, built and tested HTML emails, and maintained enterprise boilerplates to WCAG standards."
       ]
     },
     {
@@ -122,18 +148,18 @@ export const resumeData: ResumeData = {
       "company": "WebTek",
       "date": "2020 – 2021",
       "responsibilities": [
-        "Engineered <strong>50+</strong> highly-customizable WordPress themes from scratch for a diverse roster of clients.",
-        "Optimized WebTek's boilerplate and custom plugins to achieve <strong>90+</strong> Lighthouse performance scores."
+        "Built <strong>50+</strong> custom WordPress themes from scratch for agency clients, using PHP and Advanced Custom Fields (ACF).",
+        "Tuned boilerplates and custom PHP plugins to reach <strong>90+</strong> Lighthouse performance scores."
       ]
     },
     {
-      "role": "Senior Full-Stack Developer & UI/UX Designer",
+      "role": "Front-End Developer",
       "company": "OPEN MINDS",
       "date": "2017 – 2019",
       "responsibilities": [
-        "Led the redesign and development of PsychU.org, growing the active user base by <strong>315%</strong> to over <strong>82,000</strong> members.",
-        "Maintained <strong>99.99%</strong> uptime during high-traffic national events on PsychU.org through rigorous performance tuning.",
-        "Refactored legacy DOM structures within Laravel to ensure enterprise-grade WCAG compliance for clinical audiences."
+        "Led the redesign and front-end build of PsychU.org, a mental health community that grew from <strong>19,000</strong> to <strong>48,000</strong> members.",
+        "Refactored legacy Laravel front ends to meet WCAG accessibility standards for clinical audiences.",
+        "Kept PsychU.org stable during high-traffic national events through performance tuning and caching."
       ]
     },
     {
@@ -141,17 +167,17 @@ export const resumeData: ResumeData = {
       "company": "Shift Lab NY",
       "date": "2016 – 2017",
       "responsibilities": [
-        "Engineered responsive React components for Tier-1 corporate marketing initiatives, including <strong>Microsoft Sonoma</strong>.",
-        "Integrated modular, reusable front-end builds with complex WordPress and headless CMS architectures."
+        "Engineered responsive React components for corporate marketing projects, including <strong>Microsoft’s Sonoma</strong> project.",
+        "Built reusable component libraries for WordPress and headless CMS sites, shipping through Git and code reviews."
       ]
     },
     {
       "role": "Full-Stack Developer & UI/UX Designer",
-      "company": "agis internet marketing",
+      "company": "AGIS",
       "date": "2014 – 2016",
       "responsibilities": [
-        "Designed and developed custom responsive web applications using PHP, .NET, WordPress, and Shopify setups.",
-        "Collaborated with stakeholders to define goals, translated requirements into designs and code, and trained client teams."
+        "Served as sole technical and creative lead, modernizing legacy web apps in PHP, WordPress, Shopify, .NET, and Drupal.",
+        "Partnered with stakeholders to define goals, turn requirements into designs and code, and train client teams."
       ]
     }
   ],

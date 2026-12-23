@@ -1,0 +1,47 @@
+/* The resume sheet. Matches William_Mullecker_Resume.pdf: US Letter at 96dpi. */
+#resume-content {
+  max-width: 816px;
+  min-height: 1056px;
+  padding: 46px 48px 30px;
+  border: 0;
+  font-size: 12px;
+  line-height: 1.35;
+  color: #2f3744;
+  text-wrap: wrap;
+}
+#resume-content h1, #resume-content h2, #resume-content h3, #resume-content p, #resume-content ul { margin: 0; }
+.r-name { font-size: 31px; line-height: 1.05; font-weight: 700; text-transform: uppercase; color: #374151; }
+#resume-content .r-role { margin-top: 4px; font-size: 18px; font-weight: 700; text-transform: uppercase; color: #4b5563; }
+.r-contact { margin-top: 15px; display: flex; flex-wrap: wrap; gap: 7px; }
+.r-contact span, .r-chip { background: #eceef8; border-radius: 4px; color: #374151; }
+.r-contact span { padding: 4px 10px; }
+.r-section { margin-top: 30px; }
+.r-heading { display: table; font-size: 11px; font-weight: 600; text-transform: uppercase; color: #3f48a0; border-bottom: 1.5px solid #8c93cc; padding-bottom: 3px; }
+#resume-content .r-body { padding-top: 10px; }
+.r-skill { display: flex; align-items: baseline; margin-bottom: 6px; }
+.r-skill:last-child { margin-bottom: 0; }
+.r-skill b { flex: none; width: 125px; font-size: 13px; color: #374151; }
+.r-skill div { display: flex; flex-wrap: wrap; gap: 5px; }
+.r-chip { padding: 2px 6px; font-size: 11px; }
+.r-job + .r-job { margin-top: 13px; }
+.r-job { break-inside: avoid; }
+.r-job-head { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; margin-bottom: 3px; }
+.r-job-head h3 { font-size: 13.6px; font-weight: 700; color: #1f2937; }
+.r-job-head i { font-weight: 400; color: #4b5563; }
+.r-job-head span { color: #5b6270; white-space: nowrap; }
+.r-job ul { list-style: none; padding-left: 4px; }
+.r-job li { margin-bottom: 2.5px; padding-left: 9px; text-indent: -9px; }
+.r-job li strong { color: #3f48a0; font-weight: 700; }
+.r-degree { color: #1f2937; font-weight: 700; }
+
+@media screen and (max-width: 640px) {
+  #resume-content { padding: 28px 18px; font-size: 14px; }
+  .r-skill, .r-job-head { display: block; }
+  .r-skill b { display: block; width: auto; margin-bottom: 5px; font-size: 14px; }
+  .r-chip { font-size: 12.5px; }
+  .r-job-head h3 { font-size: 15px; }
+}
+@media print {
+  @page { size: letter; margin: 0; }
+  #resume-content { padding: 46px 48px 30px !important; min-height: 0; }
+}

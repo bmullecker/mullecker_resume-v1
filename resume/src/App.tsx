@@ -161,8 +161,8 @@ function App() {
       <div id="resume-content" className="resume-wrapper">
         <Header personalInfo={data.personalInfo} />
         <main>
-          <Experience experience={data.experience} />
           <Skills categories={data.skills} />
+          <Experience experience={data.experience} />
           <Education education={data.education} />
         </main>
       </div>

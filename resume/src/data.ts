@@ -128,7 +128,7 @@ export const resumeData: ResumeData = {
       "date": "2025 – 2026",
       "responsibilities": [
         "Engineered a React-based headless CMS and landing page builder optimized for local business SEO.",
-        "Built a custom CRM and client portal with intake forms, payments, file uploads, and status tracking.",
+        "Built a custom CRM and client portal with e-signatures, invoicing, file uploads, and status tracking.",
         "Developed a React resume builder and a real-time shirt design tool."
       ]
     },
@@ -183,13 +183,13 @@ export const resumeData: ResumeData = {
   ],
   "education": [
     {
-      "degree": "Bachelor of Science",
+      "degree": "B.S.",
       "major": "Web Design & Interactive Media",
       "school": "Art Institute of York, PA",
       "year": "2013"
     },
     {
-      "degree": "Associate of Science",
+      "degree": "A.S.",
       "major": "Digital Arts",
       "school": "Art Institute of York, PA",
       "year": "2011"

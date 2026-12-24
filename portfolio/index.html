@@ -76,8 +76,6 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--coral);outline-offs
 <div><h3>Umlaut</h3><p>A brand and site for a studio concept. Full-screen panels snap as you scroll, and the two dots of the umlaut run through the logo and the menu.</p><a href="https://umlaut.pages.dev" target="_blank" rel="noopener">Visit umlaut.pages.dev</a></div></article>
 <article><div class="pic"><img src="img/lawn.jpg" width="1600" height="1000" loading="lazy" alt="Property care homepage with a freshly striped lawn and large white and green type"><img class="ph" src="img/lawn-m.jpg" width="585" height="1170" loading="lazy" alt="The same homepage on a phone"></div>
 <div><h3>Property care concept</h3><p>A concept site for a landscaper, assembled from my own React component kit. A free estimate or a phone call is always one tap away.</p><a href="property-care/index.html" target="_blank" rel="noopener">Open the site</a></div></article>
-<article><div class="pic"><img src="img/wash.jpg" width="1600" height="1000" loading="lazy" alt="Pressure washing homepage with a draggable before and after photo of a fence"><img class="ph" src="img/wash-m.jpg" width="585" height="1170" loading="lazy" alt="The same homepage on a phone"></div>
-<div><h3>Pressure washing concept</h3><p>A concept site for a local business. Visitors drag a slider to see each job before and after, so the work does the selling.</p><a href="pressure-washing/index.html" target="_blank" rel="noopener">Open the site</a></div></article>
 <article><div class="pic"><img src="img/branch.jpg" width="1000" height="685" loading="lazy" alt="Branch Community homepage with an aerial photo of the church at dusk"><img class="ph" src="img/branch-m.jpg" width="390" height="768" loading="lazy" alt="Branch Community homepage on a phone"></div>
 <div><h3>Branch Community</h3><p>Full design and build on a custom WordPress theme that the church can edit without a developer.</p><a href="https://www.branchco.org" target="_blank" rel="noopener">Visit branchco.org</a></div></article>
 </div></div></section>
@@ -107,9 +105,12 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--coral);outline-offs
 <style>
 .more{padding-top:0}.strips{display:grid;gap:clamp(48px,6vw,80px)}
 .strip{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:24px clamp(28px,4vw,56px)}
-.strip h2{font-size:clamp(28px,3.2vw,38px)}.strip>div:first-child p{margin-top:10px;color:var(--soft)}
+.strip h2,#brand h2{font-size:clamp(28px,3.2vw,38px)}.strip>div:first-child p{margin-top:10px;color:var(--soft)}
 .pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 40px}
 .pair a,.pair h3{font:700 20px/1.3 "Schibsted Grotesk",sans-serif}.pair p{color:var(--soft);margin-top:6px}
+.duo{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 32px;margin-top:28px}.duo figure{margin:0}.duo img{width:100%;border:1px solid var(--line);border-radius:8px}
+.duo figcaption{margin-top:12px;color:var(--soft)}.duo b{display:block;color:var(--ink);font:700 20px/1.3 "Schibsted Grotesk",sans-serif}
+@media(max-width:760px){.duo{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:900px){.strip{grid-template-columns:minmax(0,1fr)}}@media(max-width:600px){.pair{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="band more"><div class="in strips">
@@ -118,7 +119,12 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--coral);outline-offs
 <div><a href="https://mullecker-resume.pages.dev" target="_blank" rel="noopener">Resume builder</a><p>Edit in place, keep several versions and save a PDF. React and TypeScript.</p></div></div></div>
 <div class="strip" id="wordpress"><div><h2>WordPress builds</h2><p>I’ve built 50+ custom themes. These are two of the bigger ones.</p></div><div class="pair">
 <div><a href="https://www.kraftworkk9pro.com" target="_blank" rel="noopener">Kraftwork K9 Pro</a><p>Dog listings, a store and training pages for a German Shepherd breeder. I built the whole theme from a supplied design, and the client has run it on their own since launch.</p></div>
-<div><h3>PsychU, 2017–2019</h3><p>A mental health community I designed and built at OPEN MINDS. Membership grew from 19,000 to 48,000. It has been redesigned since I left.</p></div></div></div>
+<div><h3>PsychU, 2017–2019</h3><p>The website for a mental health community. I designed and built all of it at OPEN MINDS, and membership grew from 19,000 to 48,000.</p></div></div></div>
+<div id="brand"><h2>Logos and print</h2><div class="duo">
+<figure><img src="img/logo-bird.jpg" width="1280" height="860" loading="lazy" alt="New Progressive Party logo, a red, white and blue bird, shown as a wordmark and on a blue circle"><figcaption><b>New Progressive Party</b>Logo concept, in two versions</figcaption></figure>
+<figure><img src="img/logo-claire.jpg" width="1280" height="860" loading="lazy" alt="A skyline logo for Claire Shadood shown in six color combinations"><figcaption><b>Claire Shadood</b>One real estate logo in six palettes</figcaption></figure>
+<figure><img src="img/flyer-primary.jpg" width="1280" height="860" loading="lazy" alt="Front and back of a navy and lime flyer for the Pennsylvania primary"><figcaption><b>Pennsylvania primary flyer</b>Front and back, 2016</figcaption></figure>
+</div></div>
 </div></section>
 
 <style>
@@ -126,7 +132,7 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--coral);outline-offs
 .cvb{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center}.cvb .pdf{font-weight:600;padding:10px 0}
 .exp{background:var(--tint)}.exp ul{list-style:none;padding:0;margin:36px 0 0}
 .exp li{display:grid;grid-template-columns:130px minmax(0,4fr) minmax(0,6fr);gap:4px 28px;padding:18px 0;border-top:1px solid var(--line)}
-.exp span{color:var(--soft)}.exp b{font-weight:600}
+.exp span{color:var(--soft)}.exp b{font-weight:600}.also{max-width:none;border-top:1px solid var(--line);padding-top:22px;font-size:18px}.also b{display:block}
 @media(max-width:760px){.exp li{grid-template-columns:minmax(0,1fr)}}
 .end{background:var(--indigo);color:#fff}.end p{margin:16px 0 28px;color:#dfe2ff}.end .links{display:flex;flex-wrap:wrap;gap:16px 32px;align-items:center}.end .links a:not(.btn){color:#fff;padding:10px 0}
 </style>
@@ -137,14 +143,15 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--coral);outline-offs
 <li><span>2020–2021</span><b>WebTek</b><span>Senior full-stack. 50+ custom WordPress themes.</span></li>
 <li><span>2017–2019</span><b>OPEN MINDS</b><span>Designed and built PsychU.org. Accessible Laravel front ends.</span></li>
 <li><span>2016–2017</span><b>Shift Lab NY</b><span>React components and reusable libraries.</span></li>
-<li><span>2014–2016</span><b>AGIS</b><span>Sole developer and designer on client web apps.</span></li></ul></div></section>
+<li><span>2014–2016</span><b>AGIS</b><span>Sole developer and designer on client web apps.</span></li></ul>
+<p class="also"><b>Also built or helped build</b> Microsoft’s Sonoma project, Bryant Park, an internal search tool for Horizon Blue Cross Blue Shield of New Jersey, OPEN MINDS, Central Pennsylvania Food Bank, PAAutism.org and Susquehanna Heritage.</p></div></section>
 </main>
 <footer class="band end" id="contact"><div class="in"><h2>Looking for a <span style="white-space:nowrap">front-end</span> developer?</h2>
 <p>I'm based in Pennsylvania and open to full-time remote roles.</p>
 <div class="links"><a class="btn" href="mailto:bmullecker@gmail.com">bmullecker@gmail.com</a><a href="https://www.linkedin.com/in/bmullecker" target="_blank" rel="noopener">LinkedIn</a></div></div></footer>
 <script>{
-// Inside a preview frame the concept sites can't open a new tab, so they open in place there.
-if(self!==top)document.querySelectorAll('a[href^="pressure-washing/"],a[href^="property-care/"]').forEach(a=>a.removeAttribute('target'));
+// Inside a preview frame the concept site can't open a new tab, so it opens in place there.
+if(self!==top)document.querySelectorAll('a[href^="property-care/"]').forEach(a=>a.removeAttribute('target'));
 // The PDF is only on the real site, so hide its links wherever it is missing.
 if(location.protocol!=='file:')fetch('William_Mullecker_Resume.pdf',{method:'HEAD'}).then(r=>{if(!r.ok||!/pdf/.test(r.headers.get('content-type')||''))throw 0}).catch(()=>document.querySelectorAll('.pdf').forEach(a=>a.hidden=true));
 document.querySelectorAll('[data-demo]').forEach(b=>b.onclick=()=>{const f=document.createElement('iframe');f.src='demo/index.html'+b.dataset.demo;f.title='Decorum live demo';document.getElementById('demo').replaceChildren(f);f.focus()});

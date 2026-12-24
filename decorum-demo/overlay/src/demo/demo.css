@@ -6,4 +6,4 @@
 .demo-bar i{font-style:normal}.demo-back{position:absolute;left:16px;top:50%;transform:translateY(-50%);padding:10px 4px;color:#fff;font-weight:600;text-underline-offset:3px}.demo-back:focus-visible{outline:2px solid #fff;outline-offset:2px}
 body{padding-bottom:72px}.admin-nav-dropdown{display:none!important}
 @media(max-width:600px){.demo-bar span{font-size:12px;text-align:center}body{padding-bottom:92px}}
-@media(max-width:1000px){.demo-back{position:static;transform:none}}@media(max-width:600px){.demo-bar i{display:none}.demo-back{font-size:14px;padding:4px}}
+@media(max-width:1300px){.demo-back{position:static;transform:none}}@media(max-width:600px){.demo-bar i{display:none}.demo-back{font-size:14px;padding:4px}}

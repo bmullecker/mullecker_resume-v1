@@ -49,7 +49,7 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--coral);outline-offs
 .hero .menu a{font:700 26px/1.3 "Schibsted Grotesk",sans-serif;padding:13px 0;border-bottom:1px solid #5b64c0}}
 </style>
 <header class="band hero"><div class="in">
-<nav aria-label="Main"><b>William Mullecker</b><button class="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="Menu"><svg width="26" height="26" viewBox="0 0 26 26" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path class="bars" d="M3 7H23M3 13H23M3 19H23"/><path class="x" d="M6 6L20 20M20 6L6 20"/></svg></button><div class="menu" id="menu"><a href="#experience">Experience</a><a href="#design">Sites</a><a href="#system">Apps</a><a href="#brand">Logos</a><a href="#contact">Contact</a></div></nav>
+<nav aria-label="Main"><b>William Mullecker</b><button class="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="Menu"><svg width="26" height="26" viewBox="0 0 26 26" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path class="bars" d="M3 7H23M3 13H23M3 19H23"/><path class="x" d="M6 6L20 20M20 6L6 20"/></svg></button><div class="menu" id="menu"><a href="#system">Builder</a><a href="#decorum">Decorum</a><a href="#about">About</a><a href="#experience">Experience</a><a href="#design">Client sites</a><a href="#tools">Apps</a><a href="#brand">Logos</a><a href="#contact">Contact</a></div></nav>
 <div class="top"><div class="say">
 <h1>Senior <span style="white-space:nowrap">front-end</span> developer who also designs</h1>
 <p>13+ years building for agencies and enterprise teams: custom WordPress, React, and CSS that holds up in every browser.</p>
@@ -58,6 +58,71 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--coral);outline-offs
 </div></div></header>
 
 <main>
+<style>
+.lead{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:24px clamp(28px,5vw,80px);align-items:end}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px clamp(24px,4vw,56px);margin-top:48px}
+.read{margin-top:40px;font:700 20px/1.3 "Schibsted Grotesk",sans-serif}
+.facts p{margin-top:8px;color:var(--soft)}
+.demo{margin-top:48px;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:#f6f5f0}
+.demo:not(:has(iframe)){position:relative;height:clamp(440px,52vw,620px);background:#0a0b10}
+.demo>img{width:100%;height:100%;object-fit:cover;object-position:top;opacity:.2;display:block}
+.demo .pick{position:absolute;inset:0;display:grid;place-content:center;justify-items:center;text-align:center;gap:20px;padding:24px;color:#fff;font:17px/1.5 Inter,sans-serif}.demo .pick p{margin:0;font-size:clamp(24px,3vw,32px);color:#fff}.demo .pick div{display:flex;flex-wrap:wrap;justify-content:center;gap:14px}
+.demo .btn{font-size:19px;padding:15px 28px}.demo small{font-size:16px;max-width:40ch}
+.demo iframe{display:block;width:100%;height:min(820px,86vh);border:0}
+@media(max-width:900px){.lead,.facts{grid-template-columns:minmax(0,1fr)}}
+</style>
+<style>
+.sys{background:var(--tint)}.biz{display:flex;flex-wrap:wrap;gap:8px;margin:28px 0 16px}
+.biz button{min-height:44px;padding:8px 18px;border:1px solid var(--indigo);border-radius:6px;background:#fff;color:var(--indigo);font:600 17px/1.4 Inter,sans-serif;cursor:pointer}.biz [aria-pressed=true]{background:var(--indigo);color:#fff}
+.stage{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:16px}.view{position:relative;overflow:hidden;height:600px;border-radius:8px;background:#16140f}
+.view iframe{position:absolute;top:0;left:0;border:0;transform-origin:0 0;width:100%;height:100%;pointer-events:none}
+.side{display:flex;flex-direction:column;gap:12px;min-width:0}.side pre{flex:1;margin:0;min-height:0;overflow:auto;padding:18px;border-radius:8px;background:#14162f;color:#e6e8ff;font:14px/1.7 ui-monospace,Consolas,monospace}.side .btn{text-align:center}.side .alt{background:none;color:var(--ink);box-shadow:inset 0 0 0 2px currentColor}.side a{padding:8px 0;text-align:center;font-weight:600}
+@media(max-width:1000px){.stage{grid-template-columns:minmax(0,1fr)}.side pre{max-height:240px}}
+</style>
+<section class="band sys" id="system"><div class="in">
+<div class="lead"><h2>One system, eleven very different websites</h2>
+<p>A website builder I designed and built in React. Pick a business, and its fonts, colors, layout and words all change. The config beside it picks the theme and the sections.</p></div>
+<div class="biz" role="group" aria-label="Business"><button type="button" data-trade="barbershop" aria-pressed="true">Barbershop</button><button type="button" data-trade="salon" aria-pressed="false">Salon</button><button type="button" data-trade="hvac-plumbing" aria-pressed="false">HVAC and plumbing</button><button type="button" data-trade="construction" aria-pressed="false">Construction</button><button type="button" data-trade="landscaping" aria-pressed="false">Landscaping</button><button type="button" data-trade="pressure-washing" aria-pressed="false">Pressure washing</button><button type="button" data-trade="auto-detailing" aria-pressed="false">Auto detailing</button><button type="button" data-trade="pet-grooming" aria-pressed="false">Pet grooming</button><button type="button" data-trade="dentist-med-spa" aria-pressed="false">Dentist or med spa</button><button type="button" data-trade="cleaning" aria-pressed="false">Cleaning</button><button type="button" data-trade="web-agency" aria-pressed="false">Web agency</button></div>
+<div class="stage"><div class="view"><iframe src="site-kit/index.html#embed&amp;trade=barbershop" title="Sample website built with the site system" loading="lazy" tabindex="-1"></iframe></div>
+<div class="side"><pre id="cfg" tabindex="0" aria-label="Config for this site"></pre><button class="btn" type="button" id="shuf">Shuffle the sections</button><button class="btn alt" type="button" id="portal" >Add the client portal</button><a href="site-kit/index.html#trade=build-your-own" id="full" target="_blank" rel="noopener">Build your own</a></div></div>
+<div class="facts">
+<div><h3>124 section designs</h3><p>Each one takes on the site’s theme and fits phones and desktops. They live in one React library with a Storybook.</p></div>
+<div><h3>Works like building blocks</h3><p>Add, remove or reorder sections, swap a design or change the brand color. One file holds the theme, the section list and the copy.</p></div>
+<div><h3>One command to start</h3><p>Name a folder and a business type, and it creates a working site that’s ready to edit.</p></div></div>
+</div></section>
+
+<section class="band" id="decorum"><div class="in">
+<div class="lead"><h2>The client portal that goes with those sites</h2>
+<p>Decorum is a client management app I designed and built from scratch. Add it to any of those sites and customers can approve quotes, sign, pay and follow the work in one place.</p></div>
+<div class="demo" id="demo"><img src="img/crm-today.jpg" width="1632" height="1032" loading="lazy" alt=""><div class="pick"><p><b>Try the live demo</b></p><div><button class="btn" type="button" data-demo="">As the studio</button><button class="btn" type="button" data-demo="#client">As a client</button></div><small>Real app, sample clients. Switch sides any time, and sign an agreement if you like.</small></div></div>
+<div class="facts">
+<div><h3>One pricing engine</h3><p>The browser and the server run the same pricing code, so the total a client sees is the total the server saves.</p></div>
+<div><h3>No server to look after</h3><p>React and Vite on the front. Cloudflare Functions, a D1 database and R2 file storage behind it.</p></div>
+<div><h3>Safe to change</h3><p>Development, staging and production each have their own database, and every schema change is a numbered migration.</p></div></div>
+<p class="read"><a class="btn" href="decorum.html">Read the case study</a></p>
+</div></section>
+
+<style>
+.about{background:var(--tint)}.about .in{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:40px clamp(32px,6vw,96px);align-items:start}
+.about p{margin-top:18px;max-width:62ch;font-size:18px;line-height:1.65}.about h2+p{margin-top:24px;font:500 clamp(21px,2vw,25px)/1.45 "Schibsted Grotesk",sans-serif}
+.about dl{margin:0;border-bottom:1px solid var(--line)}.about dl div{padding:18px 0;border-top:1px solid var(--line)}.about dt{font:700 18px/1.3 "Schibsted Grotesk",sans-serif}.about dd{margin:4px 0 0;color:var(--soft)}
+@media(min-width:901px){.about dl{margin-top:10px}}@media(max-width:900px){.about .in{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band about" id="about"><div class="in">
+<div><h2>About me</h2>
+<p>I studied digital arts, then web design, and I never picked a side. For 13+ years I’ve done both: the design, and the code that makes it work.</p>
+<p>I’ve been a company’s only developer and designer, a senior developer at an agency, and the person on an enterprise team that others came to when the CSS broke. I like taking something from a rough idea to a finished page, and I care about the details most people only notice when they’re wrong.</p>
+<p>The builder and Decorum started with Dayshift. I kept seeing good local businesses stuck with outdated websites or overpaying big agencies, so I built what I’d need to do it better: a way to put a site together fast, and one place to handle everything after that.</p>
+<p>I use AI a lot. It takes care of the repetitive parts, so more of my time goes into the design and the hard problems. I do my best work with a clear goal and room to focus.</p></div>
+<dl>
+<div><dt>Front end</dt><dd>HTML, CSS, Sass, JavaScript, React, jQuery</dd></div>
+<div><dt>Back end</dt><dd>PHP, WordPress, ACF, WooCommerce, Laravel, REST APIs</dd></div>
+<div><dt>Design</dt><dd>UI/UX, Figma, Photoshop, Illustrator, logos and print</dd></div>
+<div><dt>Always part of the job</dt><dd>Accessibility, performance and cross-browser testing</dd></div>
+<div><dt>Education</dt><dd>B.S. in Web Design and Interactive Media and A.S. in Digital Arts, Art Institute of York, PA</dd></div>
+</dl>
+</div></section>
+
 <style>
 .intro{max-width:62ch;margin-top:16px;color:var(--soft)}
 .roles{margin-top:44px}.roles article{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,9fr);gap:10px clamp(24px,4vw,56px);padding:26px 0;border-top:1px solid var(--line)}
@@ -70,7 +135,7 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--coral);outline-offs
 <p class="intro">Most of my work lives inside company products and client accounts. Here’s what I was responsible for at each one, and I’m happy to walk you through any of it.</p><div class="cvb"><a class="btn" href="https://resume.mullecker.com" target="_blank" rel="noopener">Open full resume</a><a class="pdf" href="William_Mullecker_Resume.pdf" download>Download PDF</a></div></div>
 <div class="roles">
 <article><div class="who"><b>TAG Digital Marketing</b>2026–Present</div><div><h3>100+ sites for 60+ clients</h3><p>Part of the team building and maintaining main, join and offer sites for fitness brands across the US and Canada. Led the launch of a high-volume join site for a gym chain that’s expanding nationally, tied into GymSales, ABC Fitness and Zapier.</p></div></article>
-<article><div class="who"><b>Independent and contract</b>2025–2026</div><div><h3>A client portal, a CMS and a shirt designer</h3><p>A React headless CMS and landing page builder for local business SEO, and a client portal with e-signatures, invoicing and file uploads. The portal, the shirt designer and a resume builder are all further down this page to try.</p></div></article>
+<article><div class="who"><b>Independent and contract</b>2025–2026</div><div><h3>A client portal, a CMS and a shirt designer</h3><p>A React headless CMS and landing page builder for local business SEO, and a client portal with e-signatures, invoicing and file uploads. The portal, the shirt designer and a resume builder are all on this page to try.</p></div></article>
 <article><div class="who"><b>Listrak</b>2021–2025</div><div><h3>The CSS expert other developers came to</h3><p>Email and SMS sign-ups for enterprise retail brands, designed and built. They grew subscriber lists by 30% and helped lift trigger revenue by up to 562%. Also built the JavaScript demo platform the strategy team used, and ran live demos for clients.</p></div></article>
 <article><div class="who"><b>WebTek</b>2020–2021</div><div><h3>25+ custom WordPress themes</h3><p>Senior full-stack developer. Agency client themes built from scratch in PHP and ACF, including WooCommerce stores. Designed most of the subpages and mobile layouts, and tuned the shared codebase to score 90+ in Lighthouse.</p></div></article>
 <article><div class="who"><b>OPEN MINDS</b>2017–2019</div><div><h3>19,000 members to 48,000</h3><p>PsychU.org, the website for a mental health community. Designed and built it, and kept it steady through high-traffic national events. Also rebuilt older Laravel front ends to meet accessibility standards for clinical audiences.</p></div></article>
@@ -79,8 +144,6 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--coral);outline-offs
 </div>
 <div class="past"><b>Also built or helped build</b><p>Bryant Park, an internal search tool for Horizon Blue Cross Blue Shield of New Jersey, Central Pennsylvania Food Bank, PAAutism.org and Susquehanna Heritage.</p></div>
 </div></section>
-
-
 
 <style>
 .design{background:var(--tint)}.own{margin-top:clamp(56px,7vw,96px)}#tools .pair{margin-top:clamp(40px,5vw,64px)}.work{margin-top:48px;display:grid;gap:clamp(48px,6vw,80px)}
@@ -108,51 +171,7 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--coral);outline-offs
 </div></div></section>
 
 <style>
-.lead{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:24px clamp(28px,5vw,80px);align-items:end}
-.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px clamp(24px,4vw,56px);margin-top:48px}
-.read{margin-top:40px;font:700 20px/1.3 "Schibsted Grotesk",sans-serif}
-.facts p{margin-top:8px;color:var(--soft)}
-.demo{margin-top:48px;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:#f6f5f0}
-.demo:not(:has(iframe)){position:relative;height:clamp(440px,52vw,620px);background:#0a0b10}
-.demo>img{width:100%;height:100%;object-fit:cover;object-position:top;opacity:.2;display:block}
-.demo .pick{position:absolute;inset:0;display:grid;place-content:center;justify-items:center;text-align:center;gap:20px;padding:24px;color:#fff;font:17px/1.5 Inter,sans-serif}.demo .pick p{margin:0;font-size:clamp(24px,3vw,32px);color:#fff}.demo .pick div{display:flex;flex-wrap:wrap;justify-content:center;gap:14px}
-.demo .btn{font-size:19px;padding:15px 28px}.demo small{font-size:16px;max-width:40ch}
-.demo iframe{display:block;width:100%;height:min(820px,86vh);border:0}
-@media(max-width:900px){.lead,.facts{grid-template-columns:minmax(0,1fr)}}
-</style>
-<style>
-.sys{background:var(--tint)}.biz{display:flex;flex-wrap:wrap;gap:8px;margin:28px 0 16px}
-.biz button{min-height:44px;padding:8px 18px;border:1px solid var(--indigo);border-radius:6px;background:#fff;color:var(--indigo);font:600 17px/1.4 Inter,sans-serif;cursor:pointer}.biz [aria-pressed=true]{background:var(--indigo);color:#fff}
-.stage{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:16px}.view{position:relative;overflow:hidden;height:600px;border-radius:8px;background:#16140f}
-.view iframe{position:absolute;top:0;left:0;border:0;transform-origin:0 0;width:100%;height:100%;pointer-events:none}
-.side{display:flex;flex-direction:column;gap:12px;min-width:0}.side pre{flex:1;margin:0;min-height:0;overflow:auto;padding:18px;border-radius:8px;background:#14162f;color:#e6e8ff;font:14px/1.7 ui-monospace,Consolas,monospace}.side .btn{text-align:center}.side .alt{background:none;color:var(--ink);box-shadow:inset 0 0 0 2px currentColor}.side a{padding:8px 0;text-align:center;font-weight:600}
-@media(max-width:1000px){.stage{grid-template-columns:minmax(0,1fr)}.side pre{max-height:240px}}
-</style>
-<section class="band sys" id="system"><div class="in">
-<div class="lead"><h2>One system, eleven very different websites</h2>
-<p>Pick a business. Its fonts, colors, layout and words all change. The config shown with it picks the theme and the sections.</p></div>
-<div class="biz" role="group" aria-label="Business"><button type="button" data-trade="barbershop" aria-pressed="true">Barbershop</button><button type="button" data-trade="salon" aria-pressed="false">Salon</button><button type="button" data-trade="hvac-plumbing" aria-pressed="false">HVAC and plumbing</button><button type="button" data-trade="construction" aria-pressed="false">Construction</button><button type="button" data-trade="landscaping" aria-pressed="false">Landscaping</button><button type="button" data-trade="pressure-washing" aria-pressed="false">Pressure washing</button><button type="button" data-trade="auto-detailing" aria-pressed="false">Auto detailing</button><button type="button" data-trade="pet-grooming" aria-pressed="false">Pet grooming</button><button type="button" data-trade="dentist-med-spa" aria-pressed="false">Dentist or med spa</button><button type="button" data-trade="cleaning" aria-pressed="false">Cleaning</button><button type="button" data-trade="web-agency" aria-pressed="false">Web agency</button></div>
-<div class="stage"><div class="view"><iframe src="site-kit/index.html#embed&amp;trade=barbershop" title="Sample website built with the site system" loading="lazy" tabindex="-1"></iframe></div>
-<div class="side"><pre id="cfg" tabindex="0" aria-label="Config for this site"></pre><button class="btn" type="button" id="shuf">Shuffle the sections</button><button class="btn alt" type="button" id="portal" >Add the client portal</button><a href="site-kit/index.html#trade=build-your-own" id="full" target="_blank" rel="noopener">Build your own</a></div></div>
-<div class="facts">
-<div><h3>124 section designs</h3><p>Each one takes on the site’s theme and fits phones and desktops. They live in one React library with a Storybook.</p></div>
-<div><h3>Works like building blocks</h3><p>Add, remove or reorder sections, swap a design or change the brand color. One file holds the theme, the section list and the copy.</p></div>
-<div><h3>One command to start</h3><p>Name a folder and a business type, and it creates a working site that’s ready to edit.</p></div></div>
-</div></section>
-
-<section class="band" id="decorum"><div class="in">
-<div class="lead"><h2>The client portal that goes with those sites</h2>
-<p>Decorum is a client management app I designed and built from scratch. Add it to any of those sites and customers can approve quotes, sign, pay and follow the work in one place.</p></div>
-<div class="demo" id="demo"><img src="img/crm-today.jpg" width="1632" height="1032" loading="lazy" alt=""><div class="pick"><p><b>Try the live demo</b></p><div><button class="btn" type="button" data-demo="">As the studio</button><button class="btn" type="button" data-demo="#client">As a client</button></div><small>Real app, sample clients. Switch sides any time, and sign an agreement if you like.</small></div></div>
-<div class="facts">
-<div><h3>One pricing engine</h3><p>The browser and the server run the same pricing code, so the total a client sees is the total the server saves.</p></div>
-<div><h3>No server to look after</h3><p>React and Vite on the front. Cloudflare Functions, a D1 database and R2 file storage behind it.</p></div>
-<div><h3>Safe to change</h3><p>Development, staging and production each have their own database, and every schema change is a numbered migration.</p></div></div>
-<p class="read"><a class="btn" href="decorum.html">Read the case study</a></p>
-</div></section>
-
-<style>
-.more{padding-top:0}.strips{display:grid;gap:clamp(48px,6vw,80px)}
+.strips{display:grid;gap:clamp(48px,6vw,80px)}
 .strip{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:24px clamp(28px,4vw,56px)}
 #tools h2,#brand h2{font-size:clamp(28px,3.2vw,38px)}.strip>div:first-child p{margin-top:10px;color:var(--soft)}
 .pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 40px}

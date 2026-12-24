@@ -17,6 +17,11 @@ const ReviewDisc = page(() => import('../pages/ReviewDiscoveryForm'), 'ReviewDis
 // The engagement the client view opens on: signed, paid and in progress.
 const FEATURED_CLIENT = 1;
 
+// Full screen needs a way out. Inside the portfolio page it doesn't.
+const inPage = () => { try { return window.parent !== window && !!window.parent.document.getElementById('demo'); } catch { return false; } };
+const fromBuilder = new URLSearchParams(window.location.search).get('from') === 'builder';
+const BACK = inPage() ? null : fromBuilder ? { href: '../site-kit/index.html#restore', text: 'Back to the builder' } : { href: '../index.html#decorum', text: 'Back to portfolio' };
+
 function Shell() {
   const nav = useNavigate(); const { pathname } = useLocation();
   const client = /^\/(review|discovery)\//.test(pathname);
@@ -48,7 +53,8 @@ function Shell() {
         <button type="button" aria-pressed={!client} onClick={() => client && nav(lastAdmin.current)}>Studio view</button>
         <button type="button" aria-pressed={client} onClick={() => !client && showClient()}>Client view</button>
       </div>
-      <span>{client ? 'The private page a client opens from their email.' : 'What the studio sees.'} Sample data, resets on reload.</span>
+      <span><i>{client ? 'The private page a client opens from their email.' : 'What the studio sees.'} </i>Sample data, resets on reload.</span>
+      {BACK && <a className="demo-back" href={BACK.href}>← {BACK.text}</a>}
     </div>
     {client ? <ReviewNav /> : <AdminNav />}
     <div className="app-content"><Suspense fallback={null}><Routes>

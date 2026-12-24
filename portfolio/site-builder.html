@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How I built the site builder | William Mullecker</title>
+<meta name="description" content="Why and how I built a system that runs a whole website from one config file.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Schibsted+Grotesk:wght@500;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#12132b);--ink:light-dark(#1b1d3a,#eceefc);--soft:light-dark(#54577a,#b3b7dc);--tint:light-dark(#eceefa,#1c1e42);--line:light-dark(#d3d6ee,#34376a);--link:light-dark(#343d9e,#aab2ff);--indigo:#343d9e;--coral:#ff7a59}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:20px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Schibsted Grotesk",Inter,sans-serif;line-height:1.08;margin:0;text-wrap:balance}
+h1,h2{font-size:clamp(32px,4.6vw,52px);letter-spacing:-.02em}h3{font-size:22px;line-height:1.2}
+p{margin:0;max-width:64ch}a{color:var(--link);text-underline-offset:3px}img{display:block;max-width:100%;height:auto}
+a:focus-visible,button:focus-visible{outline:3px solid var(--coral);outline-offset:3px}
+.band{padding:clamp(48px,7vw,96px) max(5vw,20px)}.in{max-width:1240px;margin:auto}
+.cap{font-size:14px;color:var(--soft);margin-top:10px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+[hidden]{display:none!important}
+</style>
+</head><body>
+<style>
+.hd{background:var(--indigo);color:#fff;padding-top:0}.hd a.back{display:inline-block;color:#fff;padding:18px 0;font-size:16px}
+.hd .g{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:24px clamp(28px,5vw,80px);align-items:end;padding-top:clamp(28px,5vw,64px)}
+.hd h1{font-size:clamp(38px,6vw,72px)}.hd p{color:#dfe2ff;font-size:18px;margin-bottom:24px}
+.btn{display:inline-block;background:var(--coral);color:#22120c;font-weight:600;text-decoration:none;padding:12px 22px;border-radius:6px}.btn:hover{background:#ff9176}
+.log{padding-top:clamp(20px,3vw,40px)}
+.log article{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,9fr);gap:10px clamp(24px,4vw,56px);padding:clamp(36px,4.5vw,60px) 0;border-top:1px solid var(--line)}.log article:first-child,.ba+article{border-top:0}
+.log h2{font-size:clamp(26px,3vw,38px)}.log article p{margin-top:14px;color:var(--soft)}.log .when{margin-top:6px;color:var(--ink);font-weight:600}
+.log table{width:100%;max-width:760px;margin-top:24px;border-collapse:collapse;font-size:16px;line-height:1.5}.log th,.log td{text-align:left;vertical-align:top;padding:12px 20px 12px 0;border-top:1px solid var(--line);width:50%}.log th{border-top:0;font-weight:600}.log td{color:var(--soft)}
+.ba{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 32px;padding-bottom:clamp(36px,4.5vw,60px)}.ba figure{margin:0}.ba img{width:100%;border:1px solid var(--line);border-radius:8px}
+.ba figcaption{margin-top:12px;color:var(--soft)}.ba b{display:block;color:var(--ink);font:700 20px/1.3 "Schibsted Grotesk",sans-serif}
+.end{background:var(--tint)}.end p{margin:16px 0 26px;color:var(--soft)}.end .lk{display:flex;flex-wrap:wrap;gap:16px 28px;align-items:center}
+.code{margin-top:24px;max-width:760px;overflow:auto;padding:22px 24px;border-radius:8px;background:#14162f;color:#e6e8ff;font:15px/1.7 ui-monospace,Consolas,monospace}.code i{color:#a9aee0;font-style:normal}
+.wide{margin:0;padding-bottom:clamp(36px,4.5vw,60px)}.wide img{width:100%;border:1px solid var(--line);border-radius:8px}.wide figcaption{margin-top:12px;color:var(--soft)}.wide+article{border-top:0}
+@media(max-width:760px){.hd .g,.log article,.ba{grid-template-columns:minmax(0,1fr)}}
+</style>
+<header class="band hd"><div class="in"><a class="back" href="index.html#system">← Back to portfolio</a>
+<div class="g"><h1>How I built the site builder</h1><div><p>I wanted to start my own agency and turn out good sites quickly. So I built a system where a whole website runs from one config file.</p><a class="btn" href="site-kit/index.html#trade=build-your-own">Build your own</a></div></div></div></header>
+<main class="band log"><div class="in">
+<article><p class="when">June 18–19, 2026</p><div><h2>Pitch a finished site, not an idea</h2><p>The usual way takes weeks. You design every page, build it, then put WordPress or something like it on top. Page builders are quicker, but they come with bloat and a stack of plugins to keep updated.</p><p>I wanted to walk into a pitch with the site already built, using the business’s own name, services and photos. I started with two demos, one for a plumbing company and one for a pressure washing company.</p></div></article>
+<article><p class="when">June 18, 2026</p><div><h2>One wrong name, 21 files</h2><p>Right away, an old company name had to come out of the plumbing demos. It was in the pages, the footer, the page titles and the sitemap. Fixing it touched 21 files.</p><p>That was the case for the whole system. If a client’s details live in 21 places, every new client is a hunt. They needed to live in one.</p></div></article>
+<article><p class="when">June 20–21, 2026</p><div><h2>The whole site became one file</h2><p>I split the demos into a library of React sections and moved everything about the client into a config file. It sets the look, lists the sections in order and holds the words and photos. Here’s what one looks like today.</p><pre class="code" tabindex="0" aria-label="Shortened example of a site config file"><i>// src/config/site.js, shortened</i>
+export const theme = 'evergreen';
+
+export const sections = [
+  'HeaderFloatingGlassCapsule',
+  'HeroPhotoForm',
+  'TrustInlinePills',
+  'ServicesSeasonCards',
+  'QuoteServicePicker',
+  'FooterSignup',
+];
+
+export const content = {
+  name: 'Evergreen Property Care',
+  hero: { headline: 'Lawns worth coming home to.' },
+  <i>// services, photos, hours, reviews</i>
+};</pre><p>To pitch someone new, I fill in their details. To rearrange the page, I move a line.</p></div></article>
+<article><p class="when">June 21, 2026</p><div><h2>Then I tried it on a landscaper</h2><p>The next business type was the real test, and it failed. The landscaping site was supposed to be green, but navy from the pressure washing demo kept showing up. Some of it was typed straight into the styles, and the color variables were even named “navy.”</p><p>I renamed the colors for the job they do, like accent and dark, and cleaned up every section that skipped them. That change alone covered 39 files. Now a theme sets the colors, fonts and corner shapes for everything.</p></div></article>
+<div class="ba"><figure><img src="img/cs-kit-theme-a.jpg" width="1360" height="792" loading="lazy" alt="A landscaping site in dark green with a lime button and rounded headline type"><figcaption><b>theme = 'evergreen'</b>The landscaping theme.</figcaption></figure><figure><img src="img/cs-kit-theme-b.jpg" width="1360" height="792" loading="lazy" alt="The same landscaping site in near-black with a yellow button and different headline type"><figcaption><b>theme = 'studio'</b>The same site with that one line changed.</figcaption></figure></div>
+<article><p class="when">June 21, 2026</p><div><h2>I wrote the rules down</h2><p>I use AI coding agents, so the repo has a rulebook that both they and I follow. Styles are plain CSS with clear names. Sections never contain made-up filler text, so if a client has no tagline, the tagline just isn’t there. Every section gets a Storybook page.</p><p>A system like this only stays fast if the hundredth section works the same way as the first.</p></div></article>
+<article><p class="when">December 2026</p><div><h2>Different colors weren’t enough</h2><p>I came back to it with 49 sections and a pile of layouts I’d designed but never built. Building those, plus a new set of photo-led heroes, took it to 124. It also exposed a new problem. Shuffle a barbershop and a salon, and they came out looking like the same company.</p><p>So each business now has a list of designs that suit it, along with its own theme and photos. The barbershop gets a price board. The salon gets arches and white space. Neither one gets the grid layouts, which look better on a web agency.</p></div></article>
+<div class="ba"><figure><img src="img/cs-kit-barber.jpg" width="1360" height="792" loading="lazy" alt="A dark barbershop site with condensed type and a price list over a photo of the shop"><figcaption><b>Barbershop</b></figcaption></figure><figure><img src="img/cs-kit-salon.jpg" width="1360" height="792" loading="lazy" alt="A light salon site with serif type and a portrait in an arch"><figcaption><b>Salon</b></figcaption></figure><figure><img src="img/cs-kit-build.jpg" width="1360" height="792" loading="lazy" alt="A construction site with a framing photo and project stages along the bottom"><figcaption><b>Construction</b></figcaption></figure><figure><img src="img/cs-kit-pets.jpg" width="1360" height="792" loading="lazy" alt="A playful pet grooming site with round dog photos and bright shapes"><figcaption><b>Pet grooming</b></figcaption></figure></div>
+<article><p class="when">December 2026</p><div><h2>Then I put a screen on the config</h2><p>Editing a file is fine for me, but it’s hard to show anyone. The builder does the same thing on screen. Add, remove or drag sections, swap a design, change the theme or brand color, and it writes the theme and section list for you.</p><p>The client portal is a checkbox. Turn it on, and the site gets a section about it and a login link to Decorum.</p></div></article>
+<figure class="wide"><img src="img/cs-kit-builder.jpg" width="1600" height="1000" loading="lazy" alt="The builder, with a list of sections on the left and the live site on the right"><figcaption>The panel on the left is the section list from the config file.</figcaption></figure>
+<article><p class="when">Next</p><div><h2>A building-block CMS</h2><p>Right now, changing the words still means opening the config file. The next step is a headless CMS on top of it, so a client can edit their own site from a login while the sections and themes stay the same underneath.</p><p>From there, I’d like to sell it as its own product: a CMS made of building blocks, run by one config file.</p></div></article>
+</div></main>
+<footer class="band end"><div class="in"><h2>Try it yourself</h2><p>Start from a blank business or any of the eleven samples. The businesses are made up and the photos are stock.</p><div class="lk"><a class="btn" href="site-kit/index.html#trade=build-your-own">Build your own</a><a href="decorum.html">Read the Decorum case study</a><a href="index.html">Back to my portfolio</a></div></div></footer>
+</body></html>

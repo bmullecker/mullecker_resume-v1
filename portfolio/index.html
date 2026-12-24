@@ -54,7 +54,7 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--coral);outline-offs
 <h1>Senior <span style="white-space:nowrap">front-end</span> developer who also designs</h1>
 <p>13+ years building for agencies and enterprise teams: custom WordPress, React, and CSS that holds up in every browser.</p>
 <a class="btn" href="#contact">Get in touch</a></div>
-<div class="stack"><img src="img/crm-today.jpg" width="1632" height="1032" alt="Decorum, a client management app, listing tasks and clients"><img src="img/hero-dayshift.jpg" width="1200" height="750" alt="Dayshift homepage"><img src="img/branch.jpg" width="1000" height="685" alt="Branch Community homepage"></div>
+<div class="stack"><img src="img/crm-today.jpg" width="1632" height="1032" alt="Decorum, a client management app, listing tasks and clients"><img src="img/hero-dayshift.jpg" width="1200" height="750" alt="_dayshift. homepage"><img src="img/branch.jpg" width="1000" height="685" alt="Branch Community homepage"></div>
 </div></div></header>
 
 <main>
@@ -74,17 +74,23 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--coral);outline-offs
 <style>
 .sys{background:var(--tint)}.biz{display:flex;flex-wrap:wrap;gap:8px;margin:28px 0 16px}
 .biz button{min-height:44px;padding:8px 18px;border:1px solid var(--indigo);border-radius:6px;background:#fff;color:var(--indigo);font:600 17px/1.4 Inter,sans-serif;cursor:pointer}.biz [aria-pressed=true]{background:var(--indigo);color:#fff}
-.stage{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:16px}.view{position:relative;overflow:hidden;height:600px;border-radius:8px;background:#16140f}
-.view iframe{position:absolute;top:0;left:0;border:0;transform-origin:0 0;width:100%;height:100%;pointer-events:none}
-.side{display:flex;flex-direction:column;gap:12px;min-width:0}.side pre{flex:1;margin:0;min-height:0;overflow:auto;padding:18px;border-radius:8px;background:#14162f;color:#e6e8ff;font:14px/1.7 ui-monospace,Consolas,monospace}.side .btn{text-align:center}.side .alt{background:none;color:var(--ink);box-shadow:inset 0 0 0 2px currentColor}.side .alt:hover{background:#fff}
-@media(max-width:1000px){.stage{grid-template-columns:minmax(0,1fr)}.side pre{max-height:240px}}
+.brand{font-weight:600;white-space:nowrap}
+.stage{display:grid;grid-template-columns:minmax(0,1fr) 296px;gap:20px;align-items:stretch}.view{position:relative;overflow:hidden;height:620px;border-radius:8px;background:#16140f}
+.view iframe{position:absolute;top:0;left:0;border:0;transform-origin:0 0;width:100%;height:100%}
+.phone{border:8px solid #14162f;border-radius:34px;background:#14162f}.phone iframe{border-radius:26px}
+.cover{position:absolute;inset:0;z-index:2;display:flex;align-items:flex-end;justify-content:center;padding:0 0 18px;border:0;background:none;cursor:pointer}
+.cover span{padding:10px 18px;border-radius:99px;background:#14162f;color:#fff;font:600 16px/1.3 Inter,sans-serif;box-shadow:0 4px 18px #0006}.view.on .cover{display:none}.cover:focus-visible{outline-offset:-6px}
+.side{display:grid;grid-template-columns:minmax(0,1fr) 296px;gap:20px;margin-top:20px}.side pre{margin:0;max-height:200px;overflow:auto;padding:18px;border-radius:8px;background:#14162f;color:#e6e8ff;font:14px/1.7 ui-monospace,Consolas,monospace}.acts{display:flex;flex-direction:column;gap:12px}
+.side .btn{text-align:center}.side .alt{background:none;color:var(--ink);box-shadow:inset 0 0 0 2px currentColor}.side .alt:hover{background:#fff}
+@media(max-width:900px){.stage,.side{grid-template-columns:minmax(0,1fr)}.phone{display:none}}
 </style>
 <section class="band sys" id="system"><div class="in">
 <div class="lead"><h2>One system, endless possibilities</h2>
-<p>A website builder I designed and built in React. Pick a business, and its fonts, colors, layout and words all change. The config beside it picks the theme and the sections.</p></div>
+<p>A website builder I designed and built in React. Pick a business, and its fonts, colors, layout and words all change. The config below it picks the theme and the sections.</p></div>
 <div class="biz" role="group" aria-label="Business"><button type="button" data-trade="barbershop" aria-pressed="true">Barbershop</button><button type="button" data-trade="salon" aria-pressed="false">Salon</button><button type="button" data-trade="hvac-plumbing" aria-pressed="false">HVAC and plumbing</button><button type="button" data-trade="construction" aria-pressed="false">Construction</button><button type="button" data-trade="landscaping" aria-pressed="false">Landscaping</button><button type="button" data-trade="pressure-washing" aria-pressed="false">Pressure washing</button><button type="button" data-trade="auto-detailing" aria-pressed="false">Auto detailing</button><button type="button" data-trade="pet-grooming" aria-pressed="false">Pet grooming</button><button type="button" data-trade="dentist-med-spa" aria-pressed="false">Dentist or med spa</button><button type="button" data-trade="cleaning" aria-pressed="false">Cleaning</button><button type="button" data-trade="web-agency" aria-pressed="false">Web agency</button></div>
-<div class="stage"><div class="view"><iframe src="site-kit/index.html#embed&amp;trade=barbershop" title="Sample website built with the site system" loading="lazy" tabindex="-1"></iframe></div>
-<div class="side"><pre id="cfg" tabindex="0" aria-label="Config for this site"></pre><button class="btn alt" type="button" id="shuf">Shuffle the sections</button><button class="btn alt" type="button" id="portal" >Add the client portal</button><a class="btn" href="site-kit/index.html#trade=build-your-own" id="full" target="_blank" rel="noopener">Build your own</a></div></div>
+<div class="stage"><div class="view" id="desk"><iframe src="site-kit/index.html#embed&amp;trade=barbershop" title="Sample website built with the site system" loading="lazy" tabindex="-1"></iframe><button class="cover" type="button"><span>Click to scroll this site</span></button></div>
+<div class="view phone" id="phone"><iframe title="The same website on a phone" tabindex="-1"></iframe><button class="cover" type="button" aria-label="Scroll the phone version"></button></div></div>
+<div class="side"><pre id="cfg" tabindex="0" aria-label="Config for this site"></pre><div class="acts"><button class="btn alt" type="button" id="shuf">Shuffle the sections</button><button class="btn alt" type="button" id="portal">Add the client portal</button><a class="btn" href="site-kit/index.html#trade=build-your-own" id="full" target="_blank" rel="noopener">Build your own</a></div></div>
 <div class="facts">
 <div><h3>124 section designs</h3><p>Each one takes on the site’s theme and fits phones and desktops. They live in one React library with a Storybook.</p></div>
 <div><h3>Works like building blocks</h3><p>Add, remove or reorder sections, swap a design or change the brand color. One file holds the theme, the section list and the copy.</p></div>
@@ -113,7 +119,7 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--coral);outline-offs
 <div><h2>About me</h2>
 <p>I studied digital arts, then web design, and I never picked a side. For 13+ years I’ve done both: the design, and the code that makes it work.</p>
 <p>I’ve been a company’s only developer and designer, a senior developer at an agency, and the person on an enterprise team that others came to when the CSS broke. I like taking something from a rough idea to a finished page, and I care about the details most people only notice when they’re wrong.</p>
-<p>The builder and Decorum started with Dayshift. I kept seeing good local businesses stuck with outdated websites or overpaying big agencies, so I built what I’d need to do it better: a way to put a site together fast, and one place to handle everything after that.</p>
+<p>The builder and Decorum started with <b class="brand">_dayshift.</b> I kept seeing good local businesses stuck with outdated websites or overpaying big agencies, so I built what I’d need to do it better: a way to put a site together fast, and one place to handle everything after that.</p>
 <p>I use AI a lot. It takes care of the repetitive parts, so more of my time goes into the design and the hard problems. I do my best work with a clear goal and room to focus.</p></div>
 <dl>
 <div><dt>Front end</dt><dd>HTML, CSS, Sass, JavaScript, React, jQuery</dd></div>
@@ -164,10 +170,10 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--coral);outline-offs
 </div></div>
 <h2 class="own">My own brands</h2>
 <div class="work">
-<article><div class="pic"><img src="img/dayshift-hero.jpg" width="1600" height="1000" loading="lazy" alt="Dayshift homepage, reading Your next customer is already searching for you"><img class="ph" src="img/dayshift-m.jpg" width="585" height="1170" loading="lazy" alt="Dayshift homepage on a phone"></div>
-<div><h3>Dayshift</h3><p>A web studio for local service businesses. Brand, copy, design and code. Scores 100 across all four Lighthouse checks on desktop.</p><a href="https://dayshift.agency" target="_blank" rel="noopener">Visit dayshift.agency</a></div></article>
-<article><div class="pic"><img src="img/umlaut.jpg" width="1600" height="1000" loading="lazy" alt="Umlaut homepage panel with heavy white type on black, reading Brutal design, real results"><img class="ph" src="img/umlaut-m.jpg" width="585" height="1170" loading="lazy" alt="Umlaut homepage on a phone, with the logo in burnt orange"></div>
-<div><h3>Umlaut</h3><p>A studio concept with full-screen panels that snap as you scroll. The two dots of the umlaut run through the logo and the menu. Brand, design and code.</p><a href="https://umlaut.mullecker.com" target="_blank" rel="noopener">Visit the Umlaut site</a></div></article>
+<article><div class="pic"><img src="img/dayshift-hero.jpg" width="1600" height="1000" loading="lazy" alt="_dayshift. homepage, reading Your next customer is already searching for you"><img class="ph" src="img/dayshift-m.jpg" width="585" height="1170" loading="lazy" alt="_dayshift. homepage on a phone"></div>
+<div><h3>_dayshift.</h3><p>A web studio for local service businesses. Brand, copy, design and code. Scores 100 across all four Lighthouse checks on desktop.</p><a href="https://dayshift.agency" target="_blank" rel="noopener">Visit dayshift.agency</a></div></article>
+<article><div class="pic"><img src="img/umlaut.jpg" width="1600" height="1000" loading="lazy" alt="umlaut. homepage panel with heavy white type on black, reading Brutal design, real results"><img class="ph" src="img/umlaut-m.jpg" width="585" height="1170" loading="lazy" alt="umlaut. homepage on a phone, with the logo in burnt orange"></div>
+<div><h3>umlaut.</h3><p>A studio concept with full-screen panels that snap as you scroll. The two dots of the umlaut run through the logo and the menu. Brand, design and code.</p><a href="https://umlaut.mullecker.com" target="_blank" rel="noopener">Visit the umlaut. site</a></div></article>
 </div></div></section>
 
 <style>
@@ -210,13 +216,23 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--coral);outline-offs
 <div class="links"><a class="btn" href="mailto:bmullecker@gmail.com">bmullecker@gmail.com</a><a href="https://www.linkedin.com/in/bmullecker" target="_blank" rel="noopener">LinkedIn</a></div></div></footer>
 <script>{
 // Inside a preview frame the concept site can't open a new tab, so it opens in place there.
-{const v=document.querySelector('.view'),f=v.querySelector('iframe'),send=m=>f.contentWindow.postMessage({kit:true,...m},'*'),biz=[...document.querySelectorAll('.biz button')];
-// On wide screens the sample site renders at desktop size and is scaled to fit.
-new ResizeObserver(()=>{const w=v.clientWidth,z=w>600?w/1360:1;f.style.width=w/z+'px';f.style.height=v.clientHeight/z+'px';f.style.transform=`scale(${z})`}).observe(v);
-addEventListener('message',e=>{if(e.source!==f.contentWindow||!e.data?.kit)return;document.getElementById('cfg').textContent=e.data.config;const p=document.getElementById('portal');p.textContent=e.data.portal?'Remove the client portal':'Add the client portal'});
-biz.forEach(b=>b.onclick=()=>{biz.forEach(x=>x.setAttribute('aria-pressed',x===b));send({trade:b.dataset.trade})});
-document.getElementById('shuf').onclick=()=>send({shuffle:true});
-document.getElementById('portal').onclick=()=>send({portal:true})}
+{const $=id=>document.getElementById(id),desk=$('desk'),phone=$('phone'),f=desk.querySelector('iframe'),m=phone.querySelector('iframe'),biz=[...document.querySelectorAll('.biz button')];
+const tell=(w,msg)=>w.contentWindow?.postMessage({kit:true,...msg},'*'),send=msg=>tell(f,msg);let show,lead=desk;
+if(matchMedia('(hover:none)').matches)desk.querySelector('.cover span').textContent='Tap to scroll this site';
+const fit=(v,w,full)=>new ResizeObserver(()=>{if(!v.clientWidth)return;const z=full(v)?v.clientWidth/w:1;const i=v.querySelector('iframe');i.style.width=v.clientWidth/z+'px';i.style.height=v.clientHeight/z+'px';i.style.transform=`scale(${z})`;if(v===phone&&!m.src)m.src='site-kit/index.html#embed&trade=barbershop'}).observe(v);
+fit(desk,1360,v=>v.clientWidth>600);fit(phone,390,()=>true);
+addEventListener('message',e=>{const d=e.data;if(!d?.kit)return;
+if(e.source===m.contentWindow){if('scroll' in d&&lead===phone)send({scroll:d.scroll});else if(d.show&&show&&JSON.stringify(d.show)!==JSON.stringify(show))tell(m,{show});return}
+if(e.source!==f.contentWindow)return;
+if('scroll' in d){if(lead===desk)tell(m,{scroll:d.scroll});return}
+show=d.show;tell(m,{show});$('cfg').textContent=d.config;$('portal').textContent=d.portal?'Remove the client portal':'Add the client portal'});
+/* The samples only scroll after a click, so the page itself never gets stuck on them. */
+const off=()=>[desk,phone].forEach(v=>v.classList.remove('on'));
+[desk,phone].forEach(v=>{v.querySelector('.cover').onclick=()=>{off();lead=v;v.classList.add('on');v.querySelector('iframe').focus()};v.onmouseleave=off});
+addEventListener('touchstart',e=>{if(!e.target.closest('.view'))off()},{passive:true});
+biz.forEach(b=>b.onclick=()=>{lead=desk;biz.forEach(x=>x.setAttribute('aria-pressed',x===b));send({trade:b.dataset.trade})});
+$('shuf').onclick=()=>{lead=desk;send({shuffle:true})};
+$('portal').onclick=()=>{lead=desk;send({portal:true})}}
 if(self!==top)document.querySelectorAll('a[href^="site-kit/"]').forEach(a=>a.removeAttribute('target'));
 // The PDF is only on the real site, so hide its links wherever it is missing.
 if(location.protocol!=='file:')fetch('William_Mullecker_Resume.pdf',{method:'HEAD'}).then(r=>{if(!r.ok||!/pdf/.test(r.headers.get('content-type')||''))throw 0}).catch(()=>document.querySelectorAll('.pdf').forEach(a=>a.hidden=true));

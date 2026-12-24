@@ -78,13 +78,13 @@ export const resumeData: ResumeData = {
       "items": [
         "PHP",
         "WordPress",
+        "WooCommerce",
         "ACF",
         "Laravel",
         "REST APIs",
         "Headless CMS",
         "Shopify",
-        "MySQL",
-        ".NET"
+        "MySQL"
       ]
     },
     {
@@ -150,7 +150,7 @@ export const resumeData: ResumeData = {
       "company": "WebTek",
       "date": "2020 – 2021",
       "responsibilities": [
-        "Built <strong>50+</strong> custom WordPress themes from scratch for agency clients, using PHP and Advanced Custom Fields (ACF).",
+        "Built <strong>25+</strong> custom WordPress themes from scratch for agency clients, including WooCommerce stores, using PHP and ACF.",
         "Tuned boilerplates and custom PHP plugins to reach <strong>90+</strong> Lighthouse performance scores."
       ]
     },

@@ -83,6 +83,19 @@ export async function startBackend() {
   }
   db.exec(stage.replace(/datetime\('now','-(\d+) days'\)/g, (_, d) => `'${ago(Number(d))}'`));
   await tellStories(db, env.CLIENT_FILES, defaultDiscoveryAnswers);
+  const cols = db.exec('PRAGMA table_info(engagements)')[0].values.map((r) => r[1]).filter((c) => c !== 'id');
+  const day = (n) => new Date(Date.now() + n * 864e5).toISOString().slice(0, 10);
+  const add = (from, client, business, set) => {
+    const v = { client_name: client, business_name: business, contact_email: client.split(' ')[0].toLowerCase() + '@example.com', review_token: 'sample-' + client.replace(/\W/g, ''), notes: null, ...set };
+    db.run(`INSERT INTO engagements (${cols.join()}) SELECT ${cols.map((c) => (c in v ? '?' : c)).join()} FROM engagements WHERE id=${from}`, cols.filter((c) => c in v).map((c) => v[c]));
+  };
+  [['Sara Lund', 'Lund Photography', 2500, 11], ['Amir Haddad', 'Haddad Tile', 20000, 0], ['Kate Lee', 'Lee Pilates', 5000, 13], ['Victor Ruiz', 'Ruiz Concrete', 7500, 17], ['Paula Jensen', 'Jensen Catering', 2500, 19], ['Greg Stahl', 'Stahl Fencing', 4500, 21], ['Mei Chen', 'Chen Alterations', 2500, 22], ['Rob Ellery', 'Ellery Tree Care', 15000, 25], ['Hank Doyle', 'Doyle Heating', 5000, -1]].forEach(([c, b, m, d]) => add(5, c, b, { hosting_monthly_cents: m, next_recurring_invoice_date: day(d) }));
+  add(1, 'Nadia Khan', 'Khan Family Dental', { estimated_launch_date: day(16), staging_link_sent_at: day(-5) + ' 15:00:00' });
+  add(1, 'Will Tran', 'Tran Woodworks', { estimated_launch_date: day(28), staging_link_sent_at: null });
+  add(2, 'Joan Pruitt', 'Pruitt Accounting', {});
+  add(4, 'Cole Reed', 'Reed Electric', { final_invoice_sent_at: day(-6) + ' 15:00:00' });
+  add(6, 'Beth Olsen', 'Olsen Tutoring', { sent_at: day(-8) + ' 15:00:00' });
+
 
   // File thumbnails and links point at the API, which the browser would ask a
   // real server for. Hand them the stored file instead.

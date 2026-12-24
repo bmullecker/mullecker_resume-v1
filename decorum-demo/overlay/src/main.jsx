@@ -1,5 +1,6 @@
 import { createRoot } from 'react-dom/client';
 import './styles/index.scss';
+import './styles/decorum.scss';
 import './demo/demo.css';
 import DemoApp from './demo/DemoApp.jsx';
 import { startBackend } from './demo/backend.js';
